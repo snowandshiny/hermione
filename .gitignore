@@ -35,3 +35,7 @@ coverage/
 # Coding Agents
 .trae/
 
+
+# Logging
+log/
+
